@@ -1,0 +1,274 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Toddler Meal Plan//EN
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/New_York
+X-LIC-LOCATION:America/New_York
+BEGIN:STANDARD
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+END:DAYLIGHT
+END:VTIMEZONE
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20250929T093000
+DTEND;TZID=America/New_York:20250929T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Mashed sweet potato + milk\nSnack: Banana slices + puffs
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast0@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20250929T183000
+DTEND;TZID=America/New_York:20250929T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Chicken dumplings + mashed squash\nSnack: Yogurt + diced pear
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner0@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20250930T093000
+DTEND;TZID=America/New_York:20250930T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Pancakes + fruit puree + milk\nSnack: Applesauce pouch
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast1@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20250930T183000
+DTEND;TZID=America/New_York:20250930T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Mashed potatoes + chicken + peas\nSnack: Rice cakes or puffs
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner1@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251001T093000
+DTEND;TZID=America/New_York:20251001T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Biscuits & gravy + milk\nSnack: Cheerios + diced peach
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast2@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251001T183000
+DTEND;TZID=America/New_York:20251001T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Cheese quesadilla + roasted sweet potato\nSnack: Yogurt + strawberries
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner2@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251002T093000
+DTEND;TZID=America/New_York:20251002T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:French toast sticks + milk\nSnack: Puffs + strawberries
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast3@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251002T183000
+DTEND;TZID=America/New_York:20251002T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Chicken dumplings + mashed green beans\nSnack: String cheese shreds
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner3@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251003T093000
+DTEND;TZID=America/New_York:20251003T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Pancakes + diced fruit + milk\nSnack: Applesauce + graham crackers
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast4@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251003T183000
+DTEND;TZID=America/New_York:20251003T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Mashed potatoes + ground turkey + peas\nSnack: Yogurt + blueberries
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner4@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251004T093000
+DTEND;TZID=America/New_York:20251004T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Biscuits & gravy + milk\nSnack: Cheerios + diced pear
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast5@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251004T183000
+DTEND;TZID=America/New_York:20251004T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Grilled cheese + mashed squash\nSnack: Hummus + soft pita
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner5@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251005T093000
+DTEND;TZID=America/New_York:20251005T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Pancake strip + fruit + milk\nSnack: Banana slices + puffs
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast6@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251005T183000
+DTEND;TZID=America/New_York:20251005T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Rice + chicken + zucchini\nSnack: Yogurt smoothie
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner6@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251006T093000
+DTEND;TZID=America/New_York:20251006T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Mashed squash + toast fingers + milk\nSnack: Banana slices + Cheerios
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast7@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251006T183000
+DTEND;TZID=America/New_York:20251006T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Chicken dumplings + mashed peas\nSnack: Yogurt + diced mango
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner7@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251007T093000
+DTEND;TZID=America/New_York:20251007T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Pancakes + banana spread + milk\nSnack: Applesauce pouch
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast8@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251007T183000
+DTEND;TZID=America/New_York:20251007T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Mashed potatoes + turkey + green beans\nSnack: Rice cakes or puffs
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner8@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251008T093000
+DTEND;TZID=America/New_York:20251008T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Biscuits & gravy + milk\nSnack: Graham crackers + strawberries
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast9@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251008T183000
+DTEND;TZID=America/New_York:20251008T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Mini grilled cheese + roasted sweet potato\nSnack: Yogurt + peaches
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner9@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251009T093000
+DTEND;TZID=America/New_York:20251009T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:French toast sticks + milk\nSnack: Puffs + blueberries
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast10@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251009T183000
+DTEND;TZID=America/New_York:20251009T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Chicken dumplings + mashed squash\nSnack: String cheese
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner10@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251010T093000
+DTEND;TZID=America/New_York:20251010T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Pancakes + diced pear + milk\nSnack: Applesauce + Cheerios
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast11@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251010T183000
+DTEND;TZID=America/New_York:20251010T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Rice + chicken + peas\nSnack: Yogurt smoothie
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner11@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251011T093000
+DTEND;TZID=America/New_York:20251011T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Biscuits & gravy + milk\nSnack: Banana slices + puffs
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast12@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251011T183000
+DTEND;TZID=America/New_York:20251011T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Cheese quesadilla + mashed zucchini\nSnack: Yogurt + diced mango
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner12@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251012T093000
+DTEND;TZID=America/New_York:20251012T103000
+SUMMARY:Breakfast & Snack 1
+DESCRIPTION:Pancakes + fruit topping + milk\nSnack: Strawberries + Cheerios
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:breakfast13@mealplan
+END:VEVENT
+
+BEGIN:VEVENT
+DTSTART;TZID=America/New_York:20251012T183000
+DTEND;TZID=America/New_York:20251012T193000
+SUMMARY:Dinner & Snack 2
+DESCRIPTION:Mashed potatoes + chicken + peas\nSnack: Yogurt + blueberries
+RRULE:FREQ=WEEKLY;INTERVAL=2
+UID:dinner13@mealplan
+END:VEVENT
+
+END:VCALENDAR
